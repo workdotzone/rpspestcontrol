@@ -1,0 +1,38 @@
+<%
+  const nav = [['/', 'Home'], ['/about', 'About Us'], ['/services', 'Services'], ['/service-areas', 'Areas'], ['/pest-control-charges-mumbai', 'Pricing'], ['/contact', 'Contact']];
+%>
+<div class="top-bar">
+  <div class="container">
+    <div class="top-bar-content">
+      <div class="contact-info">
+        <a href="tel:<%= site.phoneE164 %>"><i class="fas fa-phone" aria-hidden="true"></i> Call: <%= site.phone %></a>
+        <a href="mailto:<%= site.email %>"><i class="fas fa-envelope" aria-hidden="true"></i> <%= site.email %></a>
+      </div>
+      <div class="social-links">
+        <a href="https://wa.me/<%= site.whatsapp %>" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+        <a href="tel:<%= site.phoneE164 %>" aria-label="Call us"><i class="fas fa-phone-alt" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </div>
+</div>
+<header class="main-header">
+  <div class="container">
+    <nav class="navbar" aria-label="Primary">
+      <div class="logo">
+        <a href="/" aria-label="<%= site.name %> - Home">
+          <img src="/assets/images/rps-logo-header.webp" alt="<%= site.name %> logo" width="52" height="53" style="height:52px;width:auto">
+          <span><%= site.name %></span>
+        </a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu" type="button">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <% nav.forEach(function (n) { const active = page.path === n[0]; %>
+          <li><a href="<%= n[0] %>"<% if (active) { %> class="active" aria-current="page"<% } %>><%= n[1] %></a></li>
+        <% }) %>
+        <li><a href="/contact#inquiry-form" class="btn-primary-nav">Get a Quote</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>

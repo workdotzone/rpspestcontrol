@@ -1,0 +1,100 @@
+<footer class="main-footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-section">
+        <div class="footer-logo">
+          <img src="/assets/images/rps-logo-header.webp" alt="" width="52" height="53" loading="lazy" style="height:52px;width:auto;background:#fff;border-radius:8px;padding:4px">
+          <span><%= site.name %></span>
+        </div>
+        <p>Your trusted partner in pest management since <%= site.foundingDate %>. Safe, effective, and environmentally responsible pest control across Mumbai, Navi Mumbai &amp; Thane.</p>
+        <div class="footer-social">
+          <a href="https://wa.me/<%= site.whatsapp %>" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+          <a href="tel:<%= site.phoneE164 %>" aria-label="Call <%= site.name %>"><i class="fas fa-phone-alt" aria-hidden="true"></i></a>
+          <a href="mailto:<%= site.email %>" aria-label="Email <%= site.name %>"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-section">
+        <h2 class="footer-heading">Quick Links</h2>
+        <ul class="footer-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/about">About Us</a></li>
+          <li><a href="/services">Our Services</a></li>
+          <li><a href="/pest-control-charges-mumbai">Pricing &amp; Charges</a></li>
+          <li><a href="/pest-control-guides">Pest Control Guides</a></li>
+          <li><a href="/service-areas">Service Areas</a></li>
+          <li><a href="/contact">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h2 class="footer-heading">Our Services</h2>
+        <ul class="footer-links">
+          <li><a href="/residential-pest-control">Residential Pest Control</a></li>
+          <li><a href="/commercial-pest-control">Commercial Pest Control</a></li>
+          <li><a href="/termite-pest-control">Termite Control</a></li>
+          <li><a href="/cockroach-pest-control">Cockroach Control</a></li>
+          <li><a href="/rodent-pest-control">Rodent Control</a></li>
+          <li><a href="/bed-bugs-pest-control">Bed Bug Treatment</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h2 class="footer-heading">More Services</h2>
+        <ul class="footer-links">
+          <li><a href="/mosquito-pest-control">Mosquito Control</a></li>
+          <li><a href="/fly-pest-control">Fly Control</a></li>
+          <li><a href="/spider-pest-control">Spider Control</a></li>
+          <li><a href="/lizard-pest-control">Lizard Control</a></li>
+          <li><a href="/wood-borer-control">Wood Borer Control</a></li>
+          <li><a href="/services">View All Services</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h2 class="footer-heading">Top Service Areas</h2>
+        <ul class="footer-links">
+          <li><a href="/pest-control-mumbai">Pest Control Mumbai</a></li>
+          <li><a href="/pest-control-navi-mumbai">Pest Control Navi Mumbai</a></li>
+          <li><a href="/pest-control-thane">Pest Control Thane</a></li>
+          <li><a href="/pest-control-andheri">Pest Control Andheri</a></li>
+          <li><a href="/pest-control-borivali">Pest Control Borivali</a></li>
+          <li><a href="/service-areas">All 100+ Areas</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h2 class="footer-heading">Contact Us</h2>
+        <address class="footer-address">
+          <ul class="footer-contact">
+            <li><i class="fas fa-map-marker-alt" aria-hidden="true"></i><span>Mumbai, Navi Mumbai &amp; Thane<br><%= site.address.addressRegion %>, India</span></li>
+            <li><i class="fas fa-phone" aria-hidden="true"></i><a href="tel:<%= site.phoneE164 %>"><%= site.phone %></a></li>
+            <li><i class="fas fa-envelope" aria-hidden="true"></i><a href="mailto:<%= site.email %>"><%= site.email %></a></li>
+            <li><i class="fas fa-clock" aria-hidden="true"></i><span>Mon – Sat: 8:00 AM – 8:00 PM<br>24/7 Emergency Service</span></li>
+          </ul>
+        </address>
+      </div>
+    </div>
+
+    <div class="footer-badge" style="display:flex;justify-content:center;padding:20px 0">
+      <a href="https://list.tintorch.com/pest-control/rps-pest-control?utm_source=embed" rel="noopener" target="_blank">
+        <img src="https://list.tintorch.com/embed/rps-pest-control/badge.svg" width="200" height="240" loading="lazy" alt="RPS Pest Control listed on TinTorch List">
+      </a>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <%= new Date().getFullYear() %> <%= site.name %>. All Rights Reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="/contact">Contact</a><span aria-hidden="true">|</span>
+        <a href="/sitemap">Sitemap</a><span aria-hidden="true">|</span>
+        <a href="/sitemap.xml">XML Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<button id="scrollToTop" class="scroll-to-top" aria-label="Scroll to top" type="button"><i class="fas fa-arrow-up" aria-hidden="true"></i></button>
+<nav class="rps-mobile-cta" aria-label="Quick contact">
+  <a href="tel:<%= site.phoneE164 %>" class="rps-mobile-cta__item rps-mobile-cta__call"><i class="fas fa-phone-alt" aria-hidden="true"></i><span>Call Now</span></a>
+  <a href="https://wa.me/<%= site.whatsapp %>?text=Hi%20RPS%20Pest%20Control%2C%20I%20need%20a%20pest%20control%20quote." target="_blank" rel="noopener" class="rps-mobile-cta__item rps-mobile-cta__whatsapp"><i class="fab fa-whatsapp" aria-hidden="true"></i><span>WhatsApp</span></a>
+  <a href="/contact#inquiry-form" class="rps-mobile-cta__item rps-mobile-cta__quote"><i class="fas fa-clipboard-list" aria-hidden="true"></i><span>Free Quote</span></a>
+</nav>

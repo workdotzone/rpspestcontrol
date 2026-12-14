@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="<%= site.lang %>" dir="ltr">
+<head>
+<%- include('partials/head') %>
+</head>
+<body class="page-<%= page.type %>">
+<a class="skip-link" href="#main">Skip to main content</a>
+<%- include('partials/header') %>
+<% if (meta.breadcrumbs.length) { %>
+<nav class="breadcrumb-bar" aria-label="Breadcrumb">
+  <div class="container">
+    <ol>
+      <% meta.breadcrumbs.forEach(function (c, i) { %>
+        <% if (i === meta.breadcrumbs.length - 1) { %>
+          <li aria-current="page"><%= c.name %></li>
+        <% } else { %>
+          <li><a href="<%= c.path %>"><%= c.name %></a></li>
+        <% } %>
+      <% }) %>
+    </ol>
+  </div>
+</nav>
+<% } %>
+<main id="main">
+<%- page.content %>
+</main>
+<%- include('partials/footer') %>
+<script src="/js/main.js?v=<%= assetVersion %>" defer></script>
+</body>
+</html>

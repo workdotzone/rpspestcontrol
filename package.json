@@ -1,0 +1,27 @@
+{
+  "name": "rpspestcontrol",
+  "version": "1.0.0",
+  "description": "RPS Pest Control website - Node.js/Express, SEO + AEO + VSO + GEO optimised",
+  "main": "server.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "dev": "node --watch --env-file-if-exists=.env server.js",
+    "import": "node scripts/import-site.js",
+    "images": "node scripts/optimize-images.js",
+    "check": "node scripts/seo-check.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "compression": "^1.7.5",
+    "ejs": "^3.1.10",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6"
+  }
+}

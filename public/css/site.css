@@ -1,0 +1,30 @@
+/* Additions on top of the original stylesheets */
+.skip-link{position:absolute;left:-9999px;top:0;z-index:10000;background:#8B1538;color:#fff;padding:10px 16px;border-radius:0 0 6px 0}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid #f4b400;outline-offset:2px}
+
+button.nav-toggle{background:none;border:0}
+.footer-heading{color:var(--white,#fff);font-size:1.3rem;margin-bottom:25px}
+.footer-address{font-style:normal}
+
+.breadcrumb-bar{background:#f7f3f4;border-bottom:1px solid #eee;font-size:14px}
+.breadcrumb-bar ol{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:10px 0}
+.breadcrumb-bar li+li:before{content:"›";margin-right:6px;color:#999}
+.breadcrumb-bar a{color:#8B1538;text-decoration:none}
+.breadcrumb-bar a:hover{text-decoration:underline}
+.breadcrumb-bar [aria-current]{color:#555}
+
+.sitemap-section{padding:50px 0 70px}
+.sitemap-section h2{font-size:1.5rem;margin:35px 0 15px;color:#1a1a1a}
+.sitemap-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px 24px}
+.sitemap-list a{color:#8B1538;text-decoration:none;line-height:1.9}
+.sitemap-list a:hover{text-decoration:underline}
+
+.hp-field{position:absolute!important;left:-10000px!important;width:1px;height:1px;overflow:hidden}
+
+@media (max-width:767px){body{padding-bottom:64px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Old React form state banners: success is now the /thank-you page */
+.form-wrapper .alert{display:none}
+.nav-menu a.btn-primary-nav{color:#fff}

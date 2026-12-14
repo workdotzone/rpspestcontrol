@@ -1,0 +1,57 @@
+# RPS Pest Control — Node.js website
+
+The rpspestcontrol.com site, rebuilt on Node.js + Express. Every page is rendered on the
+server, so Google, Bing and AI assistants see the full content on the first request.
+
+## Run
+
+```powershell
+npm install
+npm start          # http://localhost:3000
+npm run check      # SEO audit of every page (run while the server is up)
+```
+
+Copy `.env.example` to `.env` for production settings (GA4, Search Console verification, lead webhook).
+
+## Structure
+
+| Path | What it is |
+|---|---|
+| `config/site.js` | Business name, phone, email, hours, area. Change it here and it updates everywhere, including the schema |
+| `config/redirects.js` | 301 redirect map for old and alternate URLs |
+| `content/pages/*.json` | Page content for all 136 pages imported from the live site. Edit the `content`, `title` and `description` fields |
+| `lib/fixes.js` | Corrections to the imported content (wrong map, placeholder address, broken images…) |
+| `lib/seo.js` | Meta tags and the JSON-LD @graph for each page |
+| `lib/discovery.js` | sitemap.xml, robots.txt, llms.txt, llms-full.txt, `.md` pages, web manifest |
+| `lib/extra-pages.js` | New pages: `/service-areas`, `/sitemap`, `/thank-you`, `/404` |
+| `lib/inquiry.js` | Contact form handler. Leads go to `data/inquiries.jsonl` and to the optional webhook |
+| `views/` | EJS layout: head, header, breadcrumbs, footer |
+
+### Adding a page
+Add `content/pages/<slug>.json` with `path`, `title`, `description`, `h1`, `content` and optionally `faqs`.
+The server classifies it from the URL pattern. It then shows up in the sitemap, llms.txt, schema and breadcrumbs.
+
+## SEO / AEO / VSO / GEO features
+
+- **Technical SEO**: one H1 per page, a unique title and description, a self-referencing canonical, a `Link: rel=canonical` header, hreflang `en-IN` and x-default, and robots meta. A real 404 status with noindex. gzip, long-term caching for static files, security headers (CSP, HSTS).
+- **Redirects**: one-hop 301s for http→https, www→apex, upper case→lower case, trailing slashes, `.html` and `.php` endings, `/index`, double slashes, and the legacy slug map.
+- **Sitemaps**: a sitemap index split into pages, services and locations, with `lastmod` and image entries. There is also an HTML `/sitemap` and a `/service-areas` hub, so every area page sits 2 clicks from home.
+- **Structured data**: a connected `@graph` with WebSite, LocalBusiness (NAP, geo, hours, areaServed, sameAs), WebPage, BreadcrumbList, Service and OfferCatalog per area, Article for guides, FAQPage and ItemList.
+- **AEO / VSO (answer engines, voice)**: FAQPage built from the visible FAQs, `speakable` selectors (H1, intro, FAQ), and short conversational answers.
+- **GEO (AI search)**: `/llms.txt`, `/llms-full.txt`, a Markdown copy of every page (`/about.md`, `/index.md`…) linked with `rel=alternate`, robots.txt rules that let GPTBot, ClaudeBot, PerplexityBot, Google-Extended and others crawl, and NAP that matches everywhere.
+- **App / PWA**: a web manifest with icons, shortcuts and apple-touch-icon, so the site can be installed to the home screen.
+- **Performance**: images converted to WebP (30.8 MB → 2.6 MB), the hero image preloaded, lazy images, the 1.8 MB React bundle replaced by a 2 KB script, and the icon font loaded without blocking.
+
+## Deploy
+Any Node 22+ host works: VPS + PM2 + Nginx, Render, Railway, or Hostinger/cPanel "Node.js App".
+
+```powershell
+npm ci --omit=dev
+$env:NODE_ENV="production"; npm start
+```
+
+Behind Nginx/Cloudflare, forward `X-Forwarded-Proto` so the http→https redirect works.
+After launch, submit `https://rpspestcontrol.com/sitemap.xml` in Google Search Console and Bing Webmaster Tools.
+
+`npm run import` re-pulls content from the old live site (overwrites `content/pages`).
+`npm run images` rebuilds the WebP, OG and app icons (needs the `sharp` dev dependency).

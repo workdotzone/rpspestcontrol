@@ -1,0 +1,954 @@
+[
+  {
+    "path": "/",
+    "type": "home",
+    "title": "Pest Control in Mumbai, Navi Mumbai & Thane | RPS",
+    "faqs": 15,
+    "bytes": 101740
+  },
+  {
+    "path": "/about",
+    "type": "core",
+    "title": "About RPS Pest Control | Serving Mumbai Since 2009",
+    "faqs": 0,
+    "bytes": 54236
+  },
+  {
+    "path": "/ant-pest-control",
+    "type": "service",
+    "title": "Ant Control in Mumbai | Gel Bait Treatment | RPS",
+    "faqs": 13,
+    "bytes": 107670
+  },
+  {
+    "path": "/bed-bugs-pest-control",
+    "type": "service",
+    "title": "Bed Bug Treatment Enquiries: Mumbai & Navi Mumbai | RPS",
+    "faqs": 14,
+    "bytes": 101167
+  },
+  {
+    "path": "/cockroach-pest-control",
+    "type": "service",
+    "title": "Cockroach Control in Mumbai | Gel Bait Treatment | RPS",
+    "faqs": 15,
+    "bytes": 103587
+  },
+  {
+    "path": "/commercial-pest-control",
+    "type": "service",
+    "title": "Commercial Pest Control in Mumbai | RPS",
+    "faqs": 12,
+    "bytes": 109250
+  },
+  {
+    "path": "/contact",
+    "type": "core",
+    "title": "Contact RPS Pest Control Mumbai | Book a Free Inspection",
+    "faqs": 6,
+    "bytes": 16424
+  },
+  {
+    "path": "/dog-ticks-pest-control",
+    "type": "service",
+    "title": "Dog Tick Control in Mumbai | Pet-Safe Treatment",
+    "faqs": 0,
+    "bytes": 82496
+  },
+  {
+    "path": "/eco-friendly-pest-control",
+    "type": "service",
+    "title": "Eco-Friendly Pest Control in Mumbai | RPS",
+    "faqs": 0,
+    "bytes": 84730
+  },
+  {
+    "path": "/exterminator-pest-control",
+    "type": "service",
+    "title": "Pest Exterminator Services in Mumbai | RPS Pest Control",
+    "faqs": 0,
+    "bytes": 92720
+  },
+  {
+    "path": "/fly-pest-control",
+    "type": "service",
+    "title": "Fly Control in Mumbai | Restaurants & Homes | RPS",
+    "faqs": 6,
+    "bytes": 50642
+  },
+  {
+    "path": "/food-processing-pest-control-mumbai",
+    "type": "industry",
+    "title": "Food Processing Pest Control Mumbai | IPM | RPS",
+    "faqs": 6,
+    "bytes": 16682
+  },
+  {
+    "path": "/general-pest-control",
+    "type": "service",
+    "title": "General Pest Control in Mumbai | RPS Pest Control",
+    "faqs": 10,
+    "bytes": 93485
+  },
+  {
+    "path": "/honey-bee-pest-control",
+    "type": "service",
+    "title": "Honey Bee Hive Removal in Mumbai | Safe Relocation",
+    "faqs": 10,
+    "bytes": 88981
+  },
+  {
+    "path": "/hospital-pest-control-mumbai",
+    "type": "industry",
+    "title": "Hospital Pest Control Mumbai | Clinics & Labs | RPS",
+    "faqs": 6,
+    "bytes": 16329
+  },
+  {
+    "path": "/hotel-pest-control-mumbai",
+    "type": "industry",
+    "title": "Hotel Pest Control Mumbai | Bed Bug & Rooms | RPS",
+    "faqs": 6,
+    "bytes": 16246
+  },
+  {
+    "path": "/how-to-check-for-bed-bugs",
+    "type": "guide",
+    "title": "How to Check for Bed Bugs at Home | Mumbai Guide | RPS",
+    "faqs": 5,
+    "bytes": 16333
+  },
+  {
+    "path": "/how-to-get-rid-of-cockroaches-in-mumbai",
+    "type": "guide",
+    "title": "How to Get Rid of Cockroaches in Mumbai Homes | RPS",
+    "faqs": 5,
+    "bytes": 16993
+  },
+  {
+    "path": "/how-to-get-rid-of-rats-in-mumbai",
+    "type": "guide",
+    "title": "How to Get Rid of Rats in a Mumbai Home | RPS",
+    "faqs": 4,
+    "bytes": 15039
+  },
+  {
+    "path": "/lizard-pest-control",
+    "type": "service",
+    "title": "Lizard Control in Mumbai | Kitchens & Balconies",
+    "faqs": 4,
+    "bytes": 57527
+  },
+  {
+    "path": "/monsoon-pest-control-mumbai",
+    "type": "industry",
+    "title": "Monsoon Pest Control Guide for Mumbai Homes | RPS",
+    "faqs": 4,
+    "bytes": 15524
+  },
+  {
+    "path": "/mosquito-pest-control",
+    "type": "service",
+    "title": "Mosquito Control in Mumbai | Monsoon Treatment",
+    "faqs": 4,
+    "bytes": 60339
+  },
+  {
+    "path": "/office-pest-control-mumbai",
+    "type": "industry",
+    "title": "Office Pest Control Mumbai | Pantries & Workspaces | RPS",
+    "faqs": 6,
+    "bytes": 16210
+  },
+  {
+    "path": "/pest-control-airoli",
+    "type": "location",
+    "title": "Pest Control in Airoli, Navi Mumbai | RPS",
+    "faqs": 10,
+    "bytes": 91193
+  },
+  {
+    "path": "/pest-control-ambernath",
+    "type": "location",
+    "title": "Pest Control in Ambernath East & West | RPS Pest Control",
+    "faqs": 10,
+    "bytes": 101465
+  },
+  {
+    "path": "/pest-control-ambivali",
+    "type": "location",
+    "title": "Pest Control in Ambivali | RPS Pest Control Thane",
+    "faqs": 10,
+    "bytes": 92665
+  },
+  {
+    "path": "/pest-control-andheri",
+    "type": "location",
+    "title": "Pest Control in Andheri West & East | RPS Mumbai",
+    "faqs": 15,
+    "bytes": 109751
+  },
+  {
+    "path": "/pest-control-asangaon",
+    "type": "location",
+    "title": "Pest Control in Asangaon | RPS Pest Control Thane",
+    "faqs": 10,
+    "bytes": 96402
+  },
+  {
+    "path": "/pest-control-badlapur",
+    "type": "location",
+    "title": "Pest Control in Badlapur | East & West | RPS",
+    "faqs": 10,
+    "bytes": 99407
+  },
+  {
+    "path": "/pest-control-bandra",
+    "type": "location",
+    "title": "Pest Control in Bandra | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 76702
+  },
+  {
+    "path": "/pest-control-before-moving-into-new-flat",
+    "type": "location",
+    "title": "Pest Control Before Moving Into a New Flat | RPS Mumbai",
+    "faqs": 4,
+    "bytes": 15324
+  },
+  {
+    "path": "/pest-control-belapur",
+    "type": "location",
+    "title": "Pest Control in Belapur | RPS Pest Control Navi Mumbai",
+    "faqs": 10,
+    "bytes": 76116
+  },
+  {
+    "path": "/pest-control-bhandup",
+    "type": "location",
+    "title": "Pest Control in Bhandup | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 96838
+  },
+  {
+    "path": "/pest-control-bhayandar",
+    "type": "location",
+    "title": "Pest Control in Bhayandar | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 97038
+  },
+  {
+    "path": "/pest-control-bhiwandi",
+    "type": "location",
+    "title": "Pest Control in Bhiwandi | RPS Pest Control Thane",
+    "faqs": 10,
+    "bytes": 76164
+  },
+  {
+    "path": "/pest-control-boisar",
+    "type": "location",
+    "title": "Pest Control in Boisar | RPS Pest Control Palghar",
+    "faqs": 10,
+    "bytes": 96008
+  },
+  {
+    "path": "/pest-control-borivali",
+    "type": "location",
+    "title": "Pest Control in Borivali | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 96435
+  },
+  {
+    "path": "/pest-control-byculla",
+    "type": "location",
+    "title": "Pest Control in Byculla | RPS Pest Control Mumbai",
+    "faqs": 9,
+    "bytes": 68078
+  },
+  {
+    "path": "/pest-control-charges-mumbai",
+    "type": "core",
+    "title": "Pest Control Charges in Mumbai 2026 | Price List | RPS",
+    "faqs": 6,
+    "bytes": 22952
+  },
+  {
+    "path": "/pest-control-charni-road",
+    "type": "location",
+    "title": "Pest Control in Charni Road | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 95248
+  },
+  {
+    "path": "/pest-control-chembur",
+    "type": "location",
+    "title": "Pest Control in Chembur | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 94969
+  },
+  {
+    "path": "/pest-control-chinchpokli",
+    "type": "location",
+    "title": "Pest Control in Chinchpokli | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 96993
+  },
+  {
+    "path": "/pest-control-chuna-bhatti",
+    "type": "location",
+    "title": "Pest Control in Chuna Bhatti | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 97190
+  },
+  {
+    "path": "/pest-control-churchgate",
+    "type": "location",
+    "title": "Pest Control in Churchgate | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 95529
+  },
+  {
+    "path": "/pest-control-colaba",
+    "type": "location",
+    "title": "Pest Control in Colaba | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 96008
+  },
+  {
+    "path": "/pest-control-cst",
+    "type": "location",
+    "title": "Pest Control Enquiries in CST | RPS",
+    "faqs": 10,
+    "bytes": 69819
+  },
+  {
+    "path": "/pest-control-dadar",
+    "type": "location",
+    "title": "Pest Control in Dadar East & West | RPS Pest Control",
+    "faqs": 10,
+    "bytes": 95533
+  },
+  {
+    "path": "/pest-control-dahisar",
+    "type": "location",
+    "title": "Pest Control in Dahisar | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 94598
+  },
+  {
+    "path": "/pest-control-diva",
+    "type": "location",
+    "title": "Pest Control in Diva | RPS Pest Control Thane",
+    "faqs": 10,
+    "bytes": 94254
+  },
+  {
+    "path": "/pest-control-dombivli",
+    "type": "location",
+    "title": "Pest Control in Dombivli | RPS Pest Control Thane",
+    "faqs": 10,
+    "bytes": 95098
+  },
+  {
+    "path": "/pest-control-fort",
+    "type": "location",
+    "title": "Pest Control in Fort | RPS Pest Control South Mumbai",
+    "faqs": 10,
+    "bytes": 96919
+  },
+  {
+    "path": "/pest-control-ghansoli",
+    "type": "location",
+    "title": "Pest Control in Ghansoli | RPS Pest Control Navi Mumbai",
+    "faqs": 10,
+    "bytes": 95795
+  },
+  {
+    "path": "/pest-control-ghatkopar",
+    "type": "location",
+    "title": "Pest Control in Ghatkopar | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 95773
+  },
+  {
+    "path": "/pest-control-ghodbunder-road",
+    "type": "location",
+    "title": "Pest Control in Ghodbunder Road | RPS Pest Control Thane",
+    "faqs": 10,
+    "bytes": 100367
+  },
+  {
+    "path": "/pest-control-goregaon",
+    "type": "location",
+    "title": "Pest Control in Goregaon | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 95630
+  },
+  {
+    "path": "/pest-control-govandi",
+    "type": "location",
+    "title": "Pest Control in Govandi | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 91322
+  },
+  {
+    "path": "/pest-control-grant-road",
+    "type": "location",
+    "title": "Pest Control in Grant Road, Mumbai | Same-Day Visits",
+    "faqs": 10,
+    "bytes": 96021
+  },
+  {
+    "path": "/pest-control-guides",
+    "type": "core",
+    "title": "Pest Control Guides & Tips for Mumbai Homes | RPS",
+    "faqs": 0,
+    "bytes": 8805
+  },
+  {
+    "path": "/pest-control-jogeshwari",
+    "type": "location",
+    "title": "Pest Control in Jogeshwari | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 95881
+  },
+  {
+    "path": "/pest-control-juhu",
+    "type": "location",
+    "title": "Pest Control in Juhu | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 95512
+  },
+  {
+    "path": "/pest-control-juinagar",
+    "type": "location",
+    "title": "Pest Control in Juinagar, Navi Mumbai | RPS",
+    "faqs": 10,
+    "bytes": 91490
+  },
+  {
+    "path": "/pest-control-kalamboli",
+    "type": "location",
+    "title": "Pest Control in Kalamboli | RPS Pest Control Navi Mumbai",
+    "faqs": 10,
+    "bytes": 92863
+  },
+  {
+    "path": "/pest-control-kalwa",
+    "type": "location",
+    "title": "Pest Control in Kalwa, Thane | RPS Pest Control",
+    "faqs": 10,
+    "bytes": 71121
+  },
+  {
+    "path": "/pest-control-kalyan",
+    "type": "location",
+    "title": "Pest Control in Kalyan | RPS Pest Control Thane",
+    "faqs": 10,
+    "bytes": 94981
+  },
+  {
+    "path": "/pest-control-kamothe",
+    "type": "location",
+    "title": "Pest Control in Kamothe | RPS Pest Control Navi Mumbai",
+    "faqs": 10,
+    "bytes": 96205
+  },
+  {
+    "path": "/pest-control-kandivali",
+    "type": "location",
+    "title": "Pest Control in Kandivali | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 75177
+  },
+  {
+    "path": "/pest-control-kanjurmarg",
+    "type": "location",
+    "title": "Pest Control in Kanjurmarg | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 95822
+  },
+  {
+    "path": "/pest-control-karjat",
+    "type": "location",
+    "title": "Pest Control in Karjat | RPS Pest Control Raigad",
+    "faqs": 10,
+    "bytes": 96008
+  },
+  {
+    "path": "/pest-control-kasara",
+    "type": "location",
+    "title": "Pest Control in Kasara | RPS Pest Control Thane",
+    "faqs": 10,
+    "bytes": 98702
+  },
+  {
+    "path": "/pest-control-khar",
+    "type": "location",
+    "title": "Pest Control in Khar West, Mumbai | RPS Pest Control",
+    "faqs": 10,
+    "bytes": 94437
+  },
+  {
+    "path": "/pest-control-kharghar",
+    "type": "location",
+    "title": "Pest Control in Kharghar | RPS Pest Control Navi Mumbai",
+    "faqs": 10,
+    "bytes": 83346
+  },
+  {
+    "path": "/pest-control-khopoli",
+    "type": "location",
+    "title": "Pest Control in Khopoli | RPS Pest Control Raigad",
+    "faqs": 9,
+    "bytes": 68078
+  },
+  {
+    "path": "/pest-control-kopar-khairane",
+    "type": "location",
+    "title": "Pest Control in Kopar Khairane | RPS Pest Control Navi Mumbai",
+    "faqs": 10,
+    "bytes": 75475
+  },
+  {
+    "path": "/pest-control-kurla",
+    "type": "location",
+    "title": "Pest Control in Kurla | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 94301
+  },
+  {
+    "path": "/pest-control-lokhandwala",
+    "type": "location",
+    "title": "Pest Control in Lokhandwala | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 96993
+  },
+  {
+    "path": "/pest-control-lower-parel",
+    "type": "location",
+    "title": "Pest Control in Lower Parel | Homes & Offices | RPS",
+    "faqs": 10,
+    "bytes": 95668
+  },
+  {
+    "path": "/pest-control-mahalaxmi",
+    "type": "location",
+    "title": "Pest Control in Mahalaxmi | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 96034
+  },
+  {
+    "path": "/pest-control-mahim",
+    "type": "location",
+    "title": "Pest Control in Mahim | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 94406
+  },
+  {
+    "path": "/pest-control-malad",
+    "type": "location",
+    "title": "Pest Control in Malad | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 94151
+  },
+  {
+    "path": "/pest-control-mankhurd",
+    "type": "location",
+    "title": "Pest Control in Mankhurd | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 94325
+  },
+  {
+    "path": "/pest-control-marine-lines",
+    "type": "location",
+    "title": "Pest Control in Marine Lines | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 95528
+  },
+  {
+    "path": "/pest-control-masjid-bandar",
+    "type": "location",
+    "title": "Pest Control in Masjid Bandar | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 99997
+  },
+  {
+    "path": "/pest-control-matunga",
+    "type": "location",
+    "title": "Pest Control in Matunga | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 94863
+  },
+  {
+    "path": "/pest-control-mira-road",
+    "type": "location",
+    "title": "Pest Control in Mira Road | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 94759
+  },
+  {
+    "path": "/pest-control-mulund",
+    "type": "location",
+    "title": "Pest Control in Mulund | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 94172
+  },
+  {
+    "path": "/pest-control-mumbai",
+    "type": "location",
+    "title": "Pest Control in Mumbai | RPS Pest Control Maharashtra",
+    "faqs": 10,
+    "bytes": 94204
+  },
+  {
+    "path": "/pest-control-mumbai-airport",
+    "type": "location",
+    "title": "Pest Control near Mumbai Airport | Andheri East & Sahar",
+    "faqs": 10,
+    "bytes": 97584
+  },
+  {
+    "path": "/pest-control-mumbai-central",
+    "type": "location",
+    "title": "Pest Control in Mumbai Central | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 95572
+  },
+  {
+    "path": "/pest-control-mumbra",
+    "type": "location",
+    "title": "Pest Control in Mumbra | RPS Pest Control Thane",
+    "faqs": 10,
+    "bytes": 93943
+  },
+  {
+    "path": "/pest-control-nahur",
+    "type": "location",
+    "title": "Pest Control in Nahur | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 92223
+  },
+  {
+    "path": "/pest-control-naigaon",
+    "type": "location",
+    "title": "Pest Control in Naigaon | RPS Pest Control Palghar",
+    "faqs": 10,
+    "bytes": 94139
+  },
+  {
+    "path": "/pest-control-nalasopara",
+    "type": "location",
+    "title": "Pest Control in Nalasopara | RPS Pest Control Palghar",
+    "faqs": 10,
+    "bytes": 95323
+  },
+  {
+    "path": "/pest-control-nariman-point",
+    "type": "location",
+    "title": "Pest Control in Nariman Point | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 92185
+  },
+  {
+    "path": "/pest-control-navi-mumbai",
+    "type": "location",
+    "title": "Pest Control in Navi Mumbai | RPS Pest Control",
+    "faqs": 10,
+    "bytes": 93132
+  },
+  {
+    "path": "/pest-control-nerul",
+    "type": "location",
+    "title": "Pest Control in Nerul | RPS Pest Control Navi Mumbai",
+    "faqs": 10,
+    "bytes": 95112
+  },
+  {
+    "path": "/pest-control-palghar",
+    "type": "location",
+    "title": "Pest Control in Palghar | RPS Pest Control",
+    "faqs": 10,
+    "bytes": 93909
+  },
+  {
+    "path": "/pest-control-panvel",
+    "type": "location",
+    "title": "Pest Control in Panvel | RPS Pest Control Navi Mumbai",
+    "faqs": 10,
+    "bytes": 95361
+  },
+  {
+    "path": "/pest-control-parel",
+    "type": "location",
+    "title": "Pest Control in Parel | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 95811
+  },
+  {
+    "path": "/pest-control-powai",
+    "type": "location",
+    "title": "Pest Control in Powai for Homes & Businesses | RPS",
+    "faqs": 10,
+    "bytes": 96157
+  },
+  {
+    "path": "/pest-control-prabhadevi",
+    "type": "location",
+    "title": "Pest Control in Prabhadevi | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 95755
+  },
+  {
+    "path": "/pest-control-pune",
+    "type": "location",
+    "title": "Pest Control in Pune | RPS Pest Control Maharashtra",
+    "faqs": 10,
+    "bytes": 68210
+  },
+  {
+    "path": "/pest-control-rabale",
+    "type": "location",
+    "title": "Pest Control in Rabale | RPS Pest Control Navi Mumbai",
+    "faqs": 10,
+    "bytes": 96008
+  },
+  {
+    "path": "/pest-control-rasayani",
+    "type": "location",
+    "title": "Pest Control in Rasayani | RPS Pest Control Raigad",
+    "faqs": 10,
+    "bytes": 96191
+  },
+  {
+    "path": "/pest-control-roha",
+    "type": "location",
+    "title": "Pest Control in Roha | RPS Pest Control Raigad",
+    "faqs": 10,
+    "bytes": 73604
+  },
+  {
+    "path": "/pest-control-sakinaka",
+    "type": "location",
+    "title": "Pest Control in Sakinaka | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 96402
+  },
+  {
+    "path": "/pest-control-sanpada",
+    "type": "location",
+    "title": "Pest Control in Sanpada | RPS Pest Control Navi Mumbai",
+    "faqs": 10,
+    "bytes": 96205
+  },
+  {
+    "path": "/pest-control-santacruz",
+    "type": "location",
+    "title": "Pest Control in Santacruz | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 95173
+  },
+  {
+    "path": "/pest-control-saphale",
+    "type": "location",
+    "title": "Pest Control in Saphale | RPS Pest Control Palghar",
+    "faqs": 9,
+    "bytes": 68078
+  },
+  {
+    "path": "/pest-control-seawoods",
+    "type": "location",
+    "title": "Pest Control in Seawoods | RPS Pest Control Navi Mumbai",
+    "faqs": 10,
+    "bytes": 92713
+  },
+  {
+    "path": "/pest-control-shahpur",
+    "type": "location",
+    "title": "Pest Control in Shahpur | RPS Pest Control Thane",
+    "faqs": 10,
+    "bytes": 96205
+  },
+  {
+    "path": "/pest-control-sion",
+    "type": "location",
+    "title": "Pest Control in Sion | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 93845
+  },
+  {
+    "path": "/pest-control-thakurli",
+    "type": "location",
+    "title": "Pest Control in Thakurli | RPS Pest Control Thane",
+    "faqs": 10,
+    "bytes": 70362
+  },
+  {
+    "path": "/pest-control-thane",
+    "type": "location",
+    "title": "Pest Control in Thane for Homes & Businesses | RPS",
+    "faqs": 10,
+    "bytes": 94413
+  },
+  {
+    "path": "/pest-control-titwala",
+    "type": "location",
+    "title": "Pest Control in Titwala | RPS Pest Control Thane",
+    "faqs": 10,
+    "bytes": 91267
+  },
+  {
+    "path": "/pest-control-turbhe",
+    "type": "location",
+    "title": "Pest Control in Turbhe | RPS Pest Control Navi Mumbai",
+    "faqs": 10,
+    "bytes": 95359
+  },
+  {
+    "path": "/pest-control-ulhasnagar",
+    "type": "location",
+    "title": "Pest Control in Ulhasnagar | RPS Pest Control Thane",
+    "faqs": 10,
+    "bytes": 74166
+  },
+  {
+    "path": "/pest-control-ulwe",
+    "type": "location",
+    "title": "Pest Control in Ulwe | RPS Pest Control Navi Mumbai",
+    "faqs": 10,
+    "bytes": 95614
+  },
+  {
+    "path": "/pest-control-vasai",
+    "type": "location",
+    "title": "Pest Control in Vasai | RPS Pest Control Palghar",
+    "faqs": 10,
+    "bytes": 93537
+  },
+  {
+    "path": "/pest-control-vashi",
+    "type": "location",
+    "title": "Pest Control in Vashi | RPS Pest Control Navi Mumbai",
+    "faqs": 10,
+    "bytes": 94098
+  },
+  {
+    "path": "/pest-control-versova",
+    "type": "location",
+    "title": "Pest Control in Versova | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 92523
+  },
+  {
+    "path": "/pest-control-vidyavihar",
+    "type": "location",
+    "title": "Pest Control in Vidyavihar | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 94595
+  },
+  {
+    "path": "/pest-control-vikhroli",
+    "type": "location",
+    "title": "Pest Control in Vikhroli | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 94244
+  },
+  {
+    "path": "/pest-control-vile-parle",
+    "type": "location",
+    "title": "Pest Control in Vile Parle | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 94489
+  },
+  {
+    "path": "/pest-control-virar",
+    "type": "location",
+    "title": "Pest Control in Virar | RPS Pest Control Palghar",
+    "faqs": 10,
+    "bytes": 73483
+  },
+  {
+    "path": "/pest-control-wadala",
+    "type": "location",
+    "title": "Pest Control in Wadala | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 96008
+  },
+  {
+    "path": "/pest-control-worli",
+    "type": "location",
+    "title": "Pest Control in Worli | RPS Pest Control Mumbai",
+    "faqs": 10,
+    "bytes": 93529
+  },
+  {
+    "path": "/residential-pest-control",
+    "type": "service",
+    "title": "Residential Pest Control in Mumbai | RPS Pest Control",
+    "faqs": 10,
+    "bytes": 67688
+  },
+  {
+    "path": "/restaurant-pest-control-mumbai",
+    "type": "industry",
+    "title": "Restaurant Pest Control Mumbai | FSSAI Ready | RPS",
+    "faqs": 6,
+    "bytes": 16918
+  },
+  {
+    "path": "/rodent-pest-control",
+    "type": "service",
+    "title": "Rat & Rodent Control in Mumbai | RPS Pest Control",
+    "faqs": 6,
+    "bytes": 88357
+  },
+  {
+    "path": "/services",
+    "type": "core",
+    "title": "Pest Control Services in Mumbai | RPS Pest Control",
+    "faqs": 6,
+    "bytes": 26681
+  },
+  {
+    "path": "/signs-of-termite-infestation",
+    "type": "guide",
+    "title": "Signs of Termite Infestation in Mumbai Homes | RPS",
+    "faqs": 5,
+    "bytes": 16066
+  },
+  {
+    "path": "/silverfish-pest-control",
+    "type": "service",
+    "title": "Silverfish Control in Mumbai | Books & Wardrobes | RPS",
+    "faqs": 6,
+    "bytes": 99153
+  },
+  {
+    "path": "/spider-pest-control",
+    "type": "service",
+    "title": "Spider Control in Mumbai | Web Removal | RPS",
+    "faqs": 8,
+    "bytes": 93805
+  },
+  {
+    "path": "/termite-pest-control",
+    "type": "service",
+    "title": "Termite Control in Mumbai | Pre & Post-Construction | RPS",
+    "faqs": 0,
+    "bytes": 99996
+  },
+  {
+    "path": "/warehouse-pest-control-mumbai",
+    "type": "industry",
+    "title": "Warehouse Pest Control Mumbai | Godowns | RPS",
+    "faqs": 6,
+    "bytes": 16634
+  },
+  {
+    "path": "/wood-borer-control",
+    "type": "service",
+    "title": "Wood Borer Control in Mumbai | Furniture Treatment | RPS",
+    "faqs": 8,
+    "bytes": 100642
+  }
+]
