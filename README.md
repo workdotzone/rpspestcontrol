@@ -24,8 +24,30 @@ Copy `.env.example` to `.env` for production settings (GA4, Search Console verif
 | `lib/seo.js` | Meta tags and the JSON-LD @graph for each page |
 | `lib/discovery.js` | sitemap.xml, robots.txt, llms.txt, llms-full.txt, `.md` pages, web manifest |
 | `lib/extra-pages.js` | New pages: `/service-areas`, `/sitemap`, `/thank-you`, `/404` |
-| `lib/inquiry.js` | Contact form handler. Leads go to `data/inquiries.jsonl` and to the optional webhook |
+| `lib/inquiry.js` | Contact form handler. Leads go to the webhook, and to `data/inquiries.jsonl` on hosts with a disk (not Vercel) |
 | `views/` | EJS layout: head, header, breadcrumbs, footer |
+
+### Contact form leads (required on Vercel)
+Vercel cannot save files, so set `INQUIRY_WEBHOOK_URL`. Until it is set, visitors are asked to
+send their details by WhatsApp instead. To collect leads in a Google Sheet:
+
+1. In a new Google Sheet, open **Extensions > Apps Script** and paste:
+
+```js
+function doPost(e) {
+  const d = JSON.parse(e.postData.contents);
+  const cols = ['receivedAt', 'firstName', 'lastName', 'phone', 'email', 'address', 'propertyType', 'serviceType', 'pestType', 'urgency', 'message'];
+  // The leading ' keeps values such as +91... as text, not formulas.
+  SpreadsheetApp.getActiveSpreadsheet().getSheets()[0].appendRow(cols.map((c) => "'" + (d[c] || '')));
+  return ContentService.createTextOutput('ok');
+}
+```
+
+2. **Deploy > New deployment > Web app**. Execute as: Me. Who has access: Anyone. Copy the `/exec` URL and keep it private.
+3. In Vercel, add it under **Settings > Environment Variables** as `INQUIRY_WEBHOOK_URL`, then redeploy.
+
+### Updating a page
+After editing a page's JSON, set `"updatedAt": "YYYY-MM-DD"` in it. The sitemap and schema use that date.
 
 ### Adding a page
 Add `content/pages/<slug>.json` with `path`, `title`, `description`, `h1`, `content` and optionally `faqs`.
