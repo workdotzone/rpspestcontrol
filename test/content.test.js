@@ -48,3 +48,16 @@ test('corrected area pages show their own PIN code (India Post data)', () => {
   assert.match(area('nalasopara'), /Nalasopara East \(Pin 401209\)/);
   assert.match(area('malad'), /400097 for Malad East, 400064 for Malad West/);
 });
+
+test('rewritten area pages have their own local text, not the copied template', () => {
+  const slugs = ['asangaon', 'boisar', 'chinchpokli', 'chuna-bhatti', 'colaba', 'ghodbunder-road', 'kamothe', 'karjat', 'kasara',
+    'lokhandwala', 'mahalaxmi', 'masjid-bandar', 'mumbai-airport', 'parel', 'rabale', 'sakinaka', 'sanpada', 'shahpur', 'ulwe', 'wadala'];
+  const seen = new Set();
+  for (const s of slugs) {
+    const t = area(s);
+    assert.doesNotMatch(t, /rapidly growing node|Sectors 1-20|JB Nagar/, s);
+    const lead = t.match(/<p class="area-lead">([^<]+)/)[1];
+    assert.ok(!seen.has(lead), s);
+    seen.add(lead);
+  }
+});

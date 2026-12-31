@@ -28,3 +28,19 @@ button.nav-toggle{background:none;border:0}
 /* Old React form state banners: success is now the /thank-you page */
 .form-wrapper .alert{display:none}
 .nav-menu a.btn-primary-nav{color:#fff}
+
+/* Rewritten area pages */
+.area-section{padding:60px 0}
+.area-body{max-width:900px;line-height:1.75}
+.area-body h2{font-size:1.6rem;margin:36px 0 12px}
+.area-lead{font-size:1.15rem}
+.area-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.area-card{padding:20px;border:1px solid #e6dcdf;border-radius:8px}
+.area-card h3{font-size:1.1rem;margin-bottom:8px}
+.area-list{list-style:disc;padding-left:20px;margin-bottom:14px}
+.area-body p a,.area-card a{color:#8B1538;text-decoration:underline}
+.area-body p a.btn{color:#fff;text-decoration:none}
+.area-faq{border:1px solid #e6dcdf;border-radius:8px;padding:14px 18px;margin-bottom:12px}
+.area-faq summary{font-weight:700;cursor:pointer}
+.area-faq p{margin-top:10px}
+.area-cta{margin-top:28px}
