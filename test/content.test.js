@@ -57,7 +57,8 @@ test('rewritten area pages have their own local text, not the copied template', 
     'vikhroli', 'kanjurmarg', 'dahisar', 'matunga', 'worli', 'prabhadevi', 'mahim', 'ghansoli', 'kopar-khairane', 'seawoods',
     'byculla', 'nariman-point', 'cst', 'mumbai-central', 'marine-lines', 'govandi', 'mankhurd', 'vidyavihar', 'juinagar', 'kalamboli',
     'ambivali', 'khopoli', 'nahur', 'saphale', 'mumbra', 'pune', 'naigaon', 'palghar', 'thakurli', 'diva',
-    'thane', 'navi-mumbai', 'bandra', 'powai', 'ghatkopar', 'dadar', 'santacruz', 'khar', 'juhu', 'bhandup'];
+    'thane', 'navi-mumbai', 'bandra', 'powai', 'ghatkopar', 'dadar', 'santacruz', 'khar', 'juhu', 'bhandup',
+    'mumbai', 'fort', 'churchgate', 'lower-parel', 'grant-road', 'charni-road', 'sion', 'kharghar', 'belapur', 'turbhe'];
   const seen = new Set();
   for (const s of slugs) {
     const t = area(s);
