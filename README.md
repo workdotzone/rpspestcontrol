@@ -24,12 +24,22 @@ Copy `.env.example` to `.env` for production settings (GA4, Search Console verif
 | `lib/seo.js` | Meta tags and the JSON-LD @graph for each page |
 | `lib/discovery.js` | sitemap.xml, robots.txt, llms.txt, llms-full.txt, `.md` pages, web manifest |
 | `lib/extra-pages.js` | New pages: `/service-areas`, `/sitemap`, `/thank-you`, `/404` |
-| `lib/inquiry.js` | Contact form handler. Leads go to the webhook, and to `data/inquiries.jsonl` on hosts with a disk (not Vercel) |
+| `lib/inquiry.js` | Contact form handler. Leads go to Gmail, to the optional webhook, and to `data/inquiries.jsonl` on hosts with a disk (not Vercel) |
 | `views/` | EJS layout: head, header, breadcrumbs, footer |
 
 ### Contact form leads (required on Vercel)
-Vercel cannot save files, so set `INQUIRY_WEBHOOK_URL`. Until it is set, visitors are asked to
-send their details by WhatsApp instead. To collect leads in a Google Sheet:
+Vercel cannot save files, so enquiries are emailed through Gmail. Until this is set up, visitors
+are asked to send their details by WhatsApp instead.
+
+1. Turn on 2-Step Verification for the Gmail account, then create an app password at
+   <https://myaccount.google.com/apppasswords>.
+2. In Vercel, open **Settings > Environment Variables** and add `GMAIL_USER` (the Gmail address),
+   `GMAIL_APP_PASSWORD` (the 16 letters) and `INQUIRY_TO` (who receives enquiries).
+3. Redeploy, then send a test enquiry. Never put the password in the code or on GitHub.
+
+Changing the Google account password cancels its app passwords, so create a new one afterwards.
+
+**Optional: also save leads in a Google Sheet**
 
 1. In a new Google Sheet, open **Extensions > Apps Script** and paste:
 
