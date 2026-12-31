@@ -38,6 +38,8 @@ button.nav-toggle{background:none;border:0}
 .area-card{padding:20px;border:1px solid #e6dcdf;border-radius:8px}
 .area-card h3{font-size:1.1rem;margin-bottom:8px}
 .area-list{list-style:disc;padding-left:20px;margin-bottom:14px}
+.area-steps{list-style:decimal}
+.area-list a{color:#8B1538;text-decoration:underline}
 .area-body p a,.area-card a{color:#8B1538;text-decoration:underline}
 .area-body p a.btn{color:#fff;text-decoration:none}
 .area-faq{border:1px solid #e6dcdf;border-radius:8px;padding:14px 18px;margin-bottom:12px}
